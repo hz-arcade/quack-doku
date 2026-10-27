@@ -12,6 +12,7 @@ export const es: Strings = {
   'home.levels': 'Niveles',
   'home.howto': 'Cómo se juega',
   'home.settings': 'Ajustes',
+  'home.arcade': 'Volver al arcade',
 
   'daily.title': 'Pato del Día',
   'daily.number': 'n.º {num} · {size}×{size}',

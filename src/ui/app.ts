@@ -253,6 +253,15 @@ export class App {
     row.append(levels, howto);
     actions.appendChild(row);
     v.appendChild(actions);
+
+    // A plain link out to the HZ Arcade catalog at the site root (outside the PWA scope).
+    const arcade = make('a', 'arcade-link');
+    arcade.id = 'arcadeLink';
+    arcade.href = '/';
+    arcade.appendChild(icon('back'));
+    arcade.appendChild(make('span', '', t('home.arcade')));
+    v.appendChild(arcade);
+
     this.viewEl.replaceChildren(v);
   }
 

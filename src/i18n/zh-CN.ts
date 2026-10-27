@@ -12,6 +12,7 @@ export const zhCN: Strings = {
   'home.levels': '关卡',
   'home.howto': '玩法',
   'home.settings': '设置',
+  'home.arcade': '返回游戏厅',
 
   'daily.title': '每日一鸭',
   'daily.number': '#{num} · {size}×{size}',

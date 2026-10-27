@@ -10,6 +10,7 @@ export const en = {
   'home.levels': 'Levels',
   'home.howto': 'How to play',
   'home.settings': 'Settings',
+  'home.arcade': 'Back to arcade',
 
   'daily.title': 'Daily Duck',
   'daily.number': '#{num} · {size}×{size}',

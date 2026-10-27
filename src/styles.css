@@ -515,6 +515,38 @@ body[data-view='daily'] #topbar .lang-btn {
   font-weight: 600;
 }
 
+/* Quiet way back to the HZ Arcade catalog, under the home menu. */
+.arcade-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 8px 14px 8px 10px;
+  border-radius: 999px;
+  color: var(--ink-soft);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  touch-action: manipulation;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.arcade-link .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.arcade-link:hover {
+  color: var(--ink);
+  background: var(--card);
+}
+
+.arcade-link:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
 /* ---- Levels ---- */
 
 .levels {

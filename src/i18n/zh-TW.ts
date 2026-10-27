@@ -12,6 +12,7 @@ export const zhTW: Strings = {
   'home.levels': '關卡',
   'home.howto': '玩法',
   'home.settings': '設定',
+  'home.arcade': '返回遊戲廳',
 
   'daily.title': '每日一鴨',
   'daily.number': '#{num} · {size}×{size}',
